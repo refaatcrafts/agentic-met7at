@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: met7at-backend
+  ai:
+    google:
+      genai:
+        api-key: you-api-key-here
+        chat:
+          options:
+            model: gemini-3-flash-preview
+
+met7at:
+  brevo:
+    api-key: you-api-key-here
+    sender-name: ${BREVO_SENDER_NAME:Met7at AI}
+    sender-email: hsanrft9@gmail.com
